@@ -1,7 +1,7 @@
 import pandas as pd
 
 #1
-df = pd.read_csv('demografia.csv', na_values='.', skipinitialspace=True)
+df = pd.read_csv('demografia.csv', decimal='.', na_values='.', skipinitialspace=True)
 df['KRAJE'] = df['KRAJE'].str.strip()
 print(df)
 
